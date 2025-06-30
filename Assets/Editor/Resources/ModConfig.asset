@@ -11,20 +11,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 615501dbe4f3fe94fbf4b564abb10237, type: 3}
   m_Name: ModConfig
   m_EditorClassIdentifier: 
-  id: tasNeedies
-  title: TasThiluna's Needy Pack
+  id: pinches
+  title: Pinches
   author: TasThiluna
-  description: "Word Scramble not included.\r\n\r\nThis pack contains 5 needy modules:\r\n\u2022
-    Patience\r\n\u2022 Rotating Squares\r\n\u2022 Hyperneedy\r\n\u2022 Boozleglyph
-    Identification\r\n\u2022 Simon Stashes\r\n\r\nPatience idea by Pruz, Rotating
-    Squares idea by Kusane, all other ideas and implementation by TasThiluna.\r\n\r\nManuals
-    HTML:\r\n[url=https://ktane.timwi.de/HTML/Patience.html]Patience[/url]\r\n[url=https://ktane.timwi.de/HTML/Rotating%20Squares.html]Rotating
-    Squares[/url]\r\n[url=https://ktane.timwi.de/HTML/Hyperneedy.html]Hyperneedy[/url]\r\n[url=https://ktane.timwi.de/HTML/Boozleglyph%20Identification.html]Boozleglyph
-    Identification[/url]\r\n[url=https://ktane.timwi.de/HTML/Simon%20Stashes.html]Simon
-    Stashes[/url]\r\n\r\nManuals PDF:\r\n[url=https://ktane.timwi.de/PDF/Patience.pdf]Patience[/url]\r\n[url=https://ktane.timwi.de/PDF/Rotating%20Squares.pdf]Rotating
-    Squares[/url]\r\n[url=https://ktane.timwi.de/PDF/Hyperneedy.pdf]Hyperneedy[/url]\r\n[url=https://ktane.timwi.de/PDF/Boozleglyph%20Identification.pdf]Boozleglyph
-    Identification[/url]\r\n[url=https://ktane.timwi.de/PDF/Simon%20Stashes.pdf]Simon
-    Stashes[/url]"
-  version: 2.5.4
+  description: "Trust me, this is just practice for Reaching the Top of something far greater\u2026.\r\n\r\nModule
+    idea and implementation by TasThiluna.\r\n\r\n[url=https://ktane.timwi.de/HTML/Pinches.html]Manual
+    HTML[/url]\r\n[url=https://ktane.timwi.de/PDF/Pinches.pdf]Manual PDF[/url]"
+  version: 1.0
   outputFolder: build
   previewImage: {fileID: 2800000, guid: e499019fbe32f1a4cb3e2eaf97761624, type: 3}
