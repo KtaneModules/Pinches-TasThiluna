@@ -9,7 +9,7 @@
     <ProductVersion>10.0.20506</ProductVersion>
     <SchemaVersion>2.0</SchemaVersion>
     <RootNamespace></RootNamespace>
-    <ProjectGuid>{7799E308-139B-B94F-7CEF-228D6AC5AD48}</ProjectGuid>
+    <ProjectGuid>{99A6B510-DE11-C5B9-4D68-96AB38F57715}</ProjectGuid>
     <OutputType>Library</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <AssemblyName>Assembly-CSharp</AssemblyName>
@@ -262,31 +262,31 @@
  <HintPath>C:/Program Files/Unity/Editor/Data/UnityExtensions/Unity/UnitySpatialTracking/RuntimeEditor/UnityEngine.SpatialTracking.dll</HintPath>
  </Reference>
  <Reference Include="0Harmony">
- <HintPath>C:/Needy-Pack/Assets/Plugins/Managed/0Harmony.dll</HintPath>
+ <HintPath>C:/Users/brend/OneDrive/Documents/GitHub/Pinches/Assets/Plugins/Managed/0Harmony.dll</HintPath>
  </Reference>
  <Reference Include="DotNetZip">
- <HintPath>C:/Needy-Pack/Assets/Plugins/Managed/DotNetZip.dll</HintPath>
+ <HintPath>C:/Users/brend/OneDrive/Documents/GitHub/Pinches/Assets/Plugins/Managed/DotNetZip.dll</HintPath>
  </Reference>
  <Reference Include="KMFramework">
- <HintPath>C:/Needy-Pack/Assets/Plugins/Managed/KMFramework.dll</HintPath>
+ <HintPath>C:/Users/brend/OneDrive/Documents/GitHub/Pinches/Assets/Plugins/Managed/KMFramework.dll</HintPath>
  </Reference>
  <Reference Include="KtaneModkitPatches">
- <HintPath>C:/Needy-Pack/Assets/Plugins/Managed/KtaneModkitPatches.dll</HintPath>
+ <HintPath>C:/Users/brend/OneDrive/Documents/GitHub/Pinches/Assets/Plugins/Managed/KtaneModkitPatches.dll</HintPath>
  </Reference>
  <Reference Include="KTMissionGetter">
- <HintPath>C:/Needy-Pack/Assets/Plugins/Managed/KTMissionGetter.dll</HintPath>
+ <HintPath>C:/Users/brend/OneDrive/Documents/GitHub/Pinches/Assets/Plugins/Managed/KTMissionGetter.dll</HintPath>
  </Reference>
  <Reference Include="Newtonsoft.Json">
- <HintPath>C:/Needy-Pack/Assets/Plugins/Managed/Newtonsoft.Json.dll</HintPath>
+ <HintPath>C:/Users/brend/OneDrive/Documents/GitHub/Pinches/Assets/Plugins/Managed/Newtonsoft.Json.dll</HintPath>
  </Reference>
  <Reference Include="UnityEngine.Analytics">
- <HintPath>C:/Users/erwta/AppData/Local/Unity/cache/packages/packages.unity.com/com.unity.analytics@2.0.13/UnityEngine.Analytics.dll</HintPath>
+ <HintPath>C:/Users/brend/AppData/Local/Unity/cache/packages/packages.unity.com/com.unity.analytics@2.0.13/UnityEngine.Analytics.dll</HintPath>
  </Reference>
  <Reference Include="UnityEngine.Purchasing">
- <HintPath>C:/Users/erwta/AppData/Local/Unity/cache/packages/packages.unity.com/com.unity.purchasing@0.0.19/UnityEngine.Purchasing.dll</HintPath>
+ <HintPath>C:/Users/brend/AppData/Local/Unity/cache/packages/packages.unity.com/com.unity.purchasing@0.0.19/UnityEngine.Purchasing.dll</HintPath>
  </Reference>
  <Reference Include="UnityEngine.StandardEvents">
- <HintPath>C:/Users/erwta/AppData/Local/Unity/cache/packages/packages.unity.com/com.unity.standardevents@1.0.10/UnityEngine.StandardEvents.dll</HintPath>
+ <HintPath>C:/Users/brend/AppData/Local/Unity/cache/packages/packages.unity.com/com.unity.standardevents@1.0.10/UnityEngine.StandardEvents.dll</HintPath>
  </Reference>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />

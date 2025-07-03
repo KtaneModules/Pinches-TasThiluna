@@ -155,14 +155,15 @@ public class pinches : MonoBehaviour
       }
       else
       {
+        var categoryCheck = categoryScores.Select((x, i) => new { value = x, index = i }).Where(x => x.value < pressedPinches.Count(xx => pinchCategoryIndices[xx] == x.index));
         if (!AdjacentPinches(currentPinch).Contains(ix))
         {
           Debug.LogFormat("[Pinches #{0}] You tried to grab onto a pinch that was out of reach. Strike!", moduleId);
           ResetActivation();
         }
-        else if (categoryScores.Select((x, i) => new {value = x, index = i}).Any(x => x.value < pressedPinches.Count(xx => pinchCategoryIndices[xx] == x.index)))
+        else if (categoryCheck.Any())
         {
-          Debug.LogFormat("[Pinches #{0}] You used more colors out of a category than you were allowed. Strike!", moduleId);
+          Debug.LogFormat("[Pinches #{0}] You used more colors out of category {1} than you were allowed. Strike!", moduleId, "ABCD"[categoryCheck.First().index]);
           ResetActivation();
         }
         else if (categoryScores.Select((x, i) => new {value = x, index = i}).Count(x => x.value == pressedPinches.Count(xx => pinchCategoryIndices[xx] == x.index)) == 4)
@@ -223,12 +224,35 @@ public class pinches : MonoBehaviour
       var duration = .25f;
       while (elapsed < duration)
       {
-        allButtons.localPosition = new Vector3(0f, Mathf.Lerp(down ? 0f : downPosition, down ? downPosition : 0f, elapsed / duration));
+        allButtons.localPosition = new Vector3(0f, Mathf.Lerp(down ? 0f : downPosition, down ? downPosition : 0f, elapsed / duration), -.0033f);
         yield return null;
         elapsed += Time.deltaTime;
       }
-      allButtons.localPosition = new Vector3(0f, down ? downPosition : 0f, 0f);
+      allButtons.localPosition = new Vector3(0f, down ? downPosition : 0f, -.0033f);
       foreach (Transform hl in highlights)
         hl.localPosition = new Vector3(0f, .222f, 0f);
+    }
+
+    // Twitch Plays
+#pragma warning disable 414
+    private readonly string TwitchHelpMessage = "!{0} <A/B/C/D/E><1/2/3/4> [Selects the specified pinch, chainable with spaces]";
+#pragma warning restore 414
+
+    private IEnumerator ProcessTwitchCommand(string input)
+    {
+      string[] coordSplit = input.ToUpperInvariant().Split(' ');
+      for (int i = 0; i < coordSplit.Length; i++)
+      {
+        if (coordSplit[i].Length != 2 || !"ABCDE".Contains(coordSplit[i][0]) || !"1234".Contains(coordSplit[i][1]))
+          yield break;
+      }
+      if (!active)
+        yield return "sendtochaterror You cannot select pinches while the module is deactivated!";
+      yield return null;
+      for (int i = 0; i < coordSplit.Length; i++)
+      {
+        buttons["1234".IndexOf(coordSplit[i][1]) * 5 + "ABCDE".IndexOf(coordSplit[i][0])].OnInteract();
+        yield return new WaitForSeconds(.1f);
+      }
     }
 }
